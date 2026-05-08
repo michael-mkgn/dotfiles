@@ -1,0 +1,43 @@
+{
+    "layer": "top",
+    "position": "top",
+    "margin-top": 5,
+    "margin-left": 10,
+    "margin-right": 10,
+    "spacing": 4,
+
+    "modules-left": ["clock#date", "hyprland/language"],
+    "modules-center": ["custom/music"],
+    "modules-right": ["pulseaudio", "tray"],
+
+    "clock#date": {
+        "format": "{:%H:%M | %d.%m}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+
+    "hyprland/language": {
+        "format": "{}",
+        "format-en": "US",
+        "format-ru": "RU"
+    },
+
+    "custom/music": {
+        "format": "🎵 {}",
+        "escape": true,
+        "interval": 5,
+        "exec": "playerctl metadata --format '{{ title }}' || echo ''",
+        "max-length": 30
+    },
+
+    "pulseaudio": {
+        "format": "{volume}%",
+        "format-bluetooth": "{volume}% ",
+        "format-muted": "",
+        "on-click": "pavucontrol"
+    },
+
+    "tray": {
+        "icon-size": 18,
+        "spacing": 10
+    }
+}
