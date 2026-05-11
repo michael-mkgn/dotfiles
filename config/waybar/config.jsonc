@@ -1,0 +1,52 @@
+{
+    "layer": "top",
+    "position": "top",
+    "margin-top": 5,
+    "margin-left": 10,
+    "margin-right": 10,
+    "spacing": 10,
+
+    "modules-left": ["hyprland/workspaces", "clock"],
+    "modules-center": ["mpris"],
+    "modules-right": ["pulseaudio", "network", "tray"],
+
+
+    "hyprland/workspaces": {
+        "format": "{name}",
+        "on-click": "activate"
+    },
+
+    "clock": {
+        "format": "{:%H:%M  |  %d.%m}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+
+    "mpris": {
+        "format": "{status_icon} {artist} - {title}",
+        "status-icons": {
+            "playing": "<span>󰎈</span>",
+            "paused": "<span>󰏤</span>"
+        },
+        "max-length": 40
+    },
+
+    "pulseaudio": {
+        "format": "<span>{icon}</span> {volume}%",
+        "format-icons": {
+            "default": ["", "", ""]
+        },
+        "on-click": "pavucontrol"
+    },
+
+    "network": {
+        "format-wifi": "<span></span>",
+        "format-ethernet": "<span>󰈀</span>",
+        "format-disconnected": "<span>⚠</span>",
+        "tooltip-format": "{ifname} via {gwaddr}"
+    },
+
+    "tray": {
+        "icon-size": 16,
+        "spacing": 10
+    }
+}

@@ -1,0 +1,54 @@
+* {
+    border: none;
+    font-family: "JetBrainsMono Nerd Font", "Roboto";
+    font-size: 15px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+/* Островки */
+.modules-left, .modules-center, .modules-right {
+    background: rgba(17, 17, 27, 0.9); /* Темный фон Catppuccin */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 5px; /* СКРУГЛЕНИЕ */
+    padding: 2px 12px;
+    color: #cdd6f4;
+}
+
+/* Левый островок (Воркспейсы + Время) */
+#workspaces {
+    padding-right: 8px;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    margin-right: 8px;
+}
+
+#workspaces button {
+    padding: 0 5px;
+    color: #89b4fa;
+}
+
+#workspaces button.active {
+    color: #f5c2e7;
+}
+
+/* Центральный островок (Музыка) */
+#mpris {
+    color: #3380a4; /*для музыки */
+    font-weight: bold;
+}
+
+/* Правый островок (Звук, Сеть, Трей) */
+#pulseaudio, #network, #tray {
+    padding: 0 6px;
+}
+
+#pulseaudio { color: #f9e2af; }
+#network { color: #89dceb; }
+
+/* Трей (тот самый мелкий значок) */
+#tray {
+    margin-left: 4px;
+}

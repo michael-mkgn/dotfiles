@@ -1,0 +1,43 @@
+* {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    font-family: "Noto Sans", "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(40, 40, 40, 1);
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.1);
+    /*transition-property: background-color; */
+    /*transition-duration: .5s; */
+}
+
+/* Стилизация каждого модуля */
+#clock, #custom-music, #pulseaudio, #language, #tray {
+    padding: 0 10px;
+    margin: 4px 2px;
+    background-color: rgba(40, 40, 40, 1);
+    border-radius: 8px;
+}
+
+/* Центральный модуль музыки как на скрине */
+#custom-music {
+    background: linear-gradient(45deg, #282828, #282828);
+    color: rgba(245, 245, 245, 1);
+    font-weight: bold;
+}
+
+/* Выделение отдельных элементов цветом */
+#clock.date, #language, #pulseaudio, #tray{
+    color: rgba(245,245,245,1);
+}
+
+@keyframes blink {
+    to {
+        /*background-color: ffffff;*/
+	color: #000000;
+    }
+}
